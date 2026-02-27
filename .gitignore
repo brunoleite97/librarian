@@ -1,0 +1,20 @@
+# Ambientes Virtuais
+env/
+venv/
+.env
+.agent/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de Teste / Resultados do Script
+musicas/
+Quarentena_Audio/
+relatorio_duplicatas_*.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
